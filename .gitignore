@@ -13,6 +13,8 @@ __pycache__/
 # Files the notebooks create while you run them
 notebooks/**/practice_files/
 notebooks/**/notes.txt
+notebooks/**/*.db
+notebooks/**/*.csv
 
 # OS / editor
 .DS_Store
