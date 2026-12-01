@@ -1,0 +1,6 @@
+{
+  "jupyter.notebookFileRoot": "${fileDirname}",
+  "notebook.lineNumbers": "on",
+  "notebook.output.scrolling": true,
+  "python.terminal.activateEnvironment": true
+}

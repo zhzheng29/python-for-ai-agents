@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets: never commit real keys
+.env
+
+# Files the notebooks create while you run them
+notebooks/**/practice_files/
+notebooks/**/notes.txt
+
+# OS / editor
+.DS_Store
+Thumbs.db
