@@ -26,4 +26,4 @@ def test_notebook_runs(path, tmp_path):
 
 
 def test_found_all_notebooks():
-    assert len(NOTEBOOKS) == 31
+    assert len(NOTEBOOKS) == 106
