@@ -1,0 +1,1 @@
+take notes for me of the problem I need to review in the future and push to github a separate file. strings P1, problem 20. P2 problem 26, 27, 28,29
