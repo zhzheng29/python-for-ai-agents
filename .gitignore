@@ -15,6 +15,7 @@ notebooks/**/practice_files/
 notebooks/**/notes.txt
 notebooks/**/*.db
 notebooks/**/*.csv
+notebooks/**/demo.txt
 
 # OS / editor
 .DS_Store

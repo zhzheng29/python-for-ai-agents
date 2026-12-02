@@ -16,6 +16,11 @@ Everything runs offline and without API keys. Fake clients stand in for real LLM
 | # | Notebook | You'll learn |
 | --- | --- | --- |
 | 00 | [Start here](notebooks/00_start_here.ipynb) | how notebooks and the knowledge checks work |
+| **Tier 0: reading Python syntax** | | *start here if lines like `_, _, x = s.partition(":")` look confusing* |
+| 00a | [Values, names and calls](notebooks/tier0-syntax-basics/00a_values_names_and_calls.ipynb) | how Python reads a file, types, what `=` does, operators, calling functions, nested calls |
+| 00b | [Methods, the dot, and chaining](notebooks/tier0-syntax-basics/00b_methods_and_chaining.ipynb) | attributes vs methods, new value vs changed in place, `a.b().c()` chains, dots and brackets together |
+| 00c | [Tuples, unpacking and symbols](notebooks/tier0-syntax-basics/00c_tuples_unpacking_and_symbols.ipynb) | the comma makes a tuple, `a, b = ...`, `_`, `*rest`, what `()` `[]` `{}` `:` `*` mean where, escapes |
+| 00d | [Reading real code line by line](notebooks/tier0-syntax-basics/00d_reading_real_code.ipynb) | a method for decoding any line, applied to 10 real lines from the course repos |
 | **Tier 1: core** | | |
 | 01 | [Strings and prompt templates](notebooks/tier1-core/01_strings_and_prompt_templates.ipynb) | indexing, immutability, f-strings vs templates, cleaning LLM output |
 | 02 | [Lists and dicts](notebooks/tier1-core/02_lists_and_dicts.ipynb) | mutability, references, hashing, nested agent results, tuples and sets |
@@ -42,7 +47,9 @@ Everything runs offline and without API keys. Fake clients stand in for real LLM
 | 20 | [Reliable code: OOP tools, tests, logging](notebooks/tier4-beyond-langchain/20_reliable_code_oop_tests_logging.ipynb) | `@classmethod`/`@staticmethod`/`@property`, `Enum`, `Decimal`, `logging`, `unittest` and `pytest` |
 | 21 | [Projects, config and FastAPI](notebooks/tier4-beyond-langchain/21_projects_config_and_fastapi.ipynb) | packages and relative imports, `python -m`, `__future__`, YAML config, CrewAI's decorators, FastAPI + `TestClient` |
 
-Plan on about 3–4 days each for Tiers 1 and 3, 4–5 for Tier 2, and 3–4 for Tier 4.
+Plan on about 2 days for Tier 0, 3–4 days each for Tiers 1 and 3, 4–5 for Tier 2, and 3–4 for Tier 4.
+
+**Stuck on a line?** Every exercise solution has a **How it works** box that explains it line by line (Tiers 0–2), and [`docs/python-syntax-cheatsheet.md`](docs/python-syntax-cheatsheet.md) lists every symbol, method pattern and common error on one page.
 
 ## Course map: which notebooks for which repo
 
@@ -90,7 +97,7 @@ Prefer the browser? `uv run --with jupyterlab jupyter lab` opens the same notebo
 3. Do the **knowledge check** at the end. Answer the quiz before opening the answer box, and make every exercise turn ✅.
 4. Open **Show solution** only after you've tried.
 
-Some notebooks write small files into a `practice_files/` folder (or a `.db` / `.csv` file) next to them. These are git-ignored, so you can delete them at any time.
+Some notebooks write small files into a `practice_files/` folder (or a `.db`, `.csv` or `demo.txt` file) next to them. These are git-ignored, so you can delete them at any time.
 
 ## Checking that everything runs
 
@@ -104,6 +111,7 @@ The same test runs on GitHub Actions on every push (see `.github/workflows/noteb
 
 ## Also in this repo
 
+- [`docs/python-syntax-cheatsheet.md`](docs/python-syntax-cheatsheet.md): every symbol, bracket and common error on one page.
 - [`docs/tooling-uv-and-git.md`](docs/tooling-uv-and-git.md): uv commands, `pyproject.toml`, and the Git commands for following a course branch by branch.
 
 ## Keeping your work
