@@ -40,6 +40,12 @@ Everything runs offline and without API keys. Fake clients stand in for real LLM
 | 14 | [Closures and LangGraph state](notebooks/tier3-advanced/14_closures_and_langgraph_state.ipynb) | `nonlocal`, loop capture, reducers, `Annotated`, a mini `StateGraph` |
 | 15 | [Files, JSON and HTTP](notebooks/tier3-advanced/15_files_json_http.ipynb) | `pathlib`, JSON/JSONL, HTTP status codes, `httpx` sync and async, what an LLM call looks like |
 | 16 | [Capstone: a mini agent](notebooks/capstone/16_capstone_mini_agent.ipynb) | build an async tool-calling agent with structured output from scratch |
+| **Dictionary practice** | | *100 problems, simple to agent-level; do them alongside Tiers 1–3* |
+| P1 | [The basics](notebooks/practice-dictionaries/P1_dict_basics.ipynb) | problems 1–20: create, read, add, change, remove, `.get`, `in`, loops, copies |
+| P2 | [Building and transforming](notebooks/practice-dictionaries/P2_building_and_transforming.ipynb) | problems 21–40: counting, grouping, `Counter`/`defaultdict`, sorting by value, merging, indexing |
+| P3 | [Nested data](notebooks/practice-dictionaries/P3_nested_data.ipynb) | problems 41–60: lists of dicts, dicts of dicts, agent results, tool schemas |
+| P4 | [Dots vs brackets](notebooks/practice-dictionaries/P4_dots_vs_brackets.ipynb) | problems 61–80: dicts and objects in one structure, OpenAI responses, Pydantic/dataclass conversions |
+| P5 | [Dicts in agent code](notebooks/practice-dictionaries/P5_dicts_in_agent_code.ipynb) | problems 81–100: JSON tool args, dispatch tables, graph state, validation, scoring, a full tool loop |
 | **Tier 4: beyond LangChain** | | |
 | 17 | [Calling LLM APIs directly](notebooks/tier4-beyond-langchain/17_calling_llm_apis.ipynb) | the OpenAI SDK, response objects, other providers via `base_url`, raw tool calls, streaming, `display(Markdown)` |
 | 18 | [Chat UIs with Gradio](notebooks/tier4-beyond-langchain/18_chat_uis_with_gradio.ipynb) | `Interface`, `ChatInterface` and `chat(message, history)`, streaming with `yield`, `Blocks` layouts |
