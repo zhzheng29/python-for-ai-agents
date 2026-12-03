@@ -47,6 +47,9 @@ Everything runs offline and without API keys. Fake clients stand in for real LLM
 | 19 | [Scraping, pandas and SQLite](notebooks/tier4-beyond-langchain/19_scraping_pandas_sqlite.ipynb) | requests + BeautifulSoup, DataFrames and scoring an agent, NumPy basics, safe SQL |
 | 20 | [Reliable code: OOP tools, tests, logging](notebooks/tier4-beyond-langchain/20_reliable_code_oop_tests_logging.ipynb) | `@classmethod`/`@staticmethod`/`@property`, `Enum`, `Decimal`, `logging`, `unittest` and `pytest` |
 | 21 | [Projects, config and FastAPI](notebooks/tier4-beyond-langchain/21_projects_config_and_fastapi.ipynb) | packages and relative imports, `python -m`, `__future__`, YAML config, CrewAI's decorators, FastAPI + `TestClient` |
+| **Tier 5: from scripts to software** | | *how professional projects are organized, for anyone who has written scripts but not software* |
+| 22 | [How professional projects are structured](notebooks/tier5-software-projects/22_how_professional_projects_are_structured.ipynb) | the 5 project shapes in the course repos (real trees), every root file and what it's for, `pyproject.toml` in depth (version ranges, dev groups, entry points, build system, `[tool.*]`), `__init__.py` re-exports, circular imports, import-time side effects, a checklist for reading any repo |
+| 23 | [From script to software](notebooks/tier5-software-projects/23_from_script_to_software.ipynb) | refactor a one-file agent into a `src/`-layout package: pure functions and dependency injection, settings from env/`.env`, layered modules, editable installs and `.pth` files, pytest fixtures and fakes, logging, exceptions and exit codes, ruff/CI/Docker, team workflow |
 
 ## Practice sets
 
@@ -71,7 +74,7 @@ Each topic from Tiers 1–3 has its own practice set: **100 problems in five not
 | Closures and graph state | [P1](notebooks/practice-closures-state/P1_closure_basics.ipynb) · [P2](notebooks/practice-closures-state/P2_capture_and_factories.ipynb) · [P3](notebooks/practice-closures-state/P3_state_and_reducers.ipynb) · [P4](notebooks/practice-closures-state/P4_mini_state_graph.ipynb) · [P5](notebooks/practice-closures-state/P5_graphs_in_agent_code.ipynb) | 14 | `nonlocal`, the loop trap, reducers, a mini `StateGraph`, agent graphs |
 | Files, JSON, HTTP | [P1](notebooks/practice-files-json-http/P1_paths_and_json.ipynb) · [P2](notebooks/practice-files-json-http/P2_json_and_jsonl_files.ipynb) · [P3](notebooks/practice-files-json-http/P3_csv_folders_and_safe_writes.ipynb) · [P4](notebooks/practice-files-json-http/P4_http_with_httpx.ipynb) · [P5](notebooks/practice-files-json-http/P5_llm_calls_over_http.ipynb) | 15 | JSONL, safe writes, path safety, `httpx`, retries, streaming, an agent over HTTP |
 
-Plan on about 2 days for Tier 0, 3–4 days each for Tiers 1 and 3, 4–5 for Tier 2, and 3–4 for Tier 4.
+Plan on about 2 days for Tier 0, 3–4 days each for Tiers 1 and 3, 4–5 for Tier 2, 3–4 for Tier 4, and 2–3 for Tier 5.
 
 **Stuck on a line?** Every exercise solution has a **How it works** box that explains it line by line (Tiers 0–2), and [`docs/python-syntax-cheatsheet.md`](docs/python-syntax-cheatsheet.md) lists every symbol, method pattern and common error on one page.
 
